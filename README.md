@@ -1,3 +1,9 @@
+> **⚠️ Note**
+>
+> This repository is a public technical showcase created for portfolio and recruitment purposes.
+>
+> It intentionally excludes production source code and proprietary assets while documenting the project's architecture, features and engineering approach.
+
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
            Juan Antonio De León Godoy
