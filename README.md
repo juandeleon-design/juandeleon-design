@@ -1,21 +1,20 @@
-👋 Hi, I'm Juan Antonio de León Godoy
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+           Juan Antonio De León Godoy
 
 Senior Full Stack Software Engineer
-
 Software Architect
 
-30+ Years Building Enterprise Solutions
-
-Currently Building
-
-🚀 ISP Platform ERP
-
-Enterprise SaaS Platform
+Building Enterprise SaaS Solutions
 for Internet Service Providers
 
---------------------------------------
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
-Tech Stack
+30+ Years Experience
+
+Open to Remote
+
+Available Worldwide
 
 Node.js
 
@@ -25,15 +24,7 @@ TypeScript
 
 PostgreSQL
 
-Cloudflare
-
-MikroTik
-
-Linux
-
-REST APIs
-
---------------------------------------
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 Featured Projects
 
@@ -43,6 +34,6 @@ CompartamosLaBiblia.org
 
 Network Automation
 
---------------------------------------
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 Open to Remote Opportunities
