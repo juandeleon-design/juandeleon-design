@@ -32,16 +32,6 @@ PostgreSQL
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
-Featured Projects
-
-ISP Platform ERP
-
-CompartamosLaBiblia.org
-
-Network Automation
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-
 ## 🚀 Featured Projects
 
 ### ISP Platform ERP
